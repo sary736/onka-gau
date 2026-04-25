@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="kk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Тойға шақыру</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <section class="hero" id="home">
+        <div class="hero__media" aria-hidden="true"></div>
+        <div class="hero__shade"></div>
+        <div class="hero__content">
+          <p class="eyebrow">Құрметті ағайын-туыс, дос-жаран</p>
+          <h1>Өмірсерік &amp; Гаухар</h1>
+          <p class="hero__text">
+            Сіздерді шаңырағымыздың қуанышына ортақтасып, ақ тілектеріңізді
+            білдіруге шақырамыз.
+          </p>
+          <p class="hosts">Той иелері: Барысбек, Айман</p>
+          <div class="hero__date">
+            <span>26 шілде 2026</span>
+            <span>18:00</span>
+          </div>
+          <a class="primary-link" href="#map">Өтетін орынды көру</a>
+        </div>
+      </section>
+
+      <section class="music-panel" aria-label="Музыка">
+        <div>
+          <p class="section-kicker">Музыка</p>
+          <h2>Шақыру әуені</h2>
+        </div>
+        <button class="music-button" type="button" id="musicButton">
+          <span class="music-button__icon" aria-hidden="true">♪</span>
+          <span id="musicButtonText">Әуенді ашу</span>
+        </button>
+        <a
+          class="music-link"
+          href="https://youtu.be/9mqDghrm5Jk"
+          target="_blank"
+          rel="noreferrer"
+        >
+          YouTube
+        </a>
+      </section>
+
+      <section class="countdown-section" id="timer">
+        <p class="section-kicker">Кері санау</p>
+        <h2>Қуанышты күнге дейін</h2>
+        <div class="countdown" id="countdown" aria-live="polite">
+          <div>
+            <strong id="days">00</strong>
+            <span>күн</span>
+          </div>
+          <div>
+            <strong id="hours">00</strong>
+            <span>сағат</span>
+          </div>
+          <div>
+            <strong id="minutes">00</strong>
+            <span>минут</span>
+          </div>
+          <div>
+            <strong id="seconds">00</strong>
+            <span>секунд</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="story-section">
+        <p class="section-kicker">Біз туралы</p>
+        <h2>Махаббатқа толы кеш</h2>
+        <p>
+          Бұл кеште жақындарымызбен бірге әдемі естелік қалдырғымыз келеді.
+          Келіп, ақ батаңызды беріп, қуанышымыздың қадірлі қонағы болыңыз.
+        </p>
+      </section>
+
+      <section class="album-section" id="album">
+        <div class="section-heading">
+          <p class="section-kicker">Фото альбом</p>
+          <h2>Естелік сәттер</h2>
+        </div>
+        <div class="album-grid">
+          <img
+            src="assets/album-1.png"
+            alt="Өмірсерік пен Гаухардың естелік суреті"
+          />
+          <img
+            src="assets/album-2.png"
+            alt="Өмірсерік пен Гаухар тауда"
+          />
+          <img
+            src="assets/album-3.png"
+            alt="Өмірсерік пен Гаухар әткеншекте"
+          />
+          <img
+            src="assets/album-4.png"
+            alt="Өмірсерік пен Гаухар кафеде"
+          />
+        </div>
+
+        <div class="wishes" id="wishes">
+          <div class="section-heading">
+            <p class="section-kicker">Тілектер</p>
+            <h2>Қонақтардың ақ тілегі</h2>
+          </div>
+          <form class="wish-form" id="wishForm">
+            <input id="guestName" type="text" placeholder="Атыңыз" required />
+            <textarea
+              id="guestWish"
+              placeholder="Тілегіңізді жазыңыз"
+              rows="4"
+              required
+            ></textarea>
+            <button type="submit">Тілек қалдыру</button>
+          </form>
+          <div class="wish-list" id="wishList"></div>
+        </div>
+      </section>
+
+      <section class="map-section" id="map">
+        <div class="section-heading">
+          <p class="section-kicker">Мекенжай</p>
+          <h2>Өтетін орны</h2>
+          <p>Алтын-Орда той сарайы</p>
+        </div>
+        <div class="map-frame">
+          <iframe
+            title="Той өтетін орын картасы"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=https%3A%2F%2Fmaps.app.goo.gl%2FXHcKZsJcaFEf67Wx9&output=embed"
+          ></iframe>
+        </div>
+        <a
+          class="map-link"
+          href="https://maps.app.goo.gl/XHcKZsJcaFEf67Wx9"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Google Maps-та ашу
+        </a>
+      </section>
+
+      <section class="faq-section" id="faq">
+        <div class="section-heading">
+          <p class="section-kicker">Сұрақ-жауап</p>
+          <h2>Жиі қойылатын сұрақтар</h2>
+        </div>
+        <div class="faq-list">
+          <details open>
+            <summary>Тойға нешеде келу керек?</summary>
+            <p>Қонақтарды қарсы алу 17:30-да басталады, салтанатты кеш 18:00-де.</p>
+          </details>
+          <details>
+            <summary>Дресс-код бар ма?</summary>
+            <p>Ашық, нәзік түстердегі сәнді киім таңдасаңыз, ортақ әдемі көрініс болады.</p>
+          </details>
+          <details>
+            <summary>Балалармен келуге бола ма?</summary>
+            <p>Иә, қуанышымызға отбасыңызбен бірге келуіңізге болады.</p>
+          </details>
+          <details>
+            <summary>Қалай жауап беремін?</summary>
+            <p>Төмендегі батырма арқылы WhatsApp-қа жазып, қатысатыныңызды хабарлаңыз.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="rsvp-section">
+        <p class="section-kicker">Қатысуыңызды растаңыз</p>
+        <h2>Сізді асыға күтеміз</h2>
+        <a
+          class="primary-link"
+          href="https://wa.me/97685227784?text=%D0%A1%D3%99%D0%BB%D0%B5%D0%BC%2C%20%D1%82%D0%BE%D0%B9%D2%93%D0%B0%20%D2%9B%D0%B0%D1%82%D1%8B%D1%81%D0%B0%D0%BC%D1%8B%D0%BD"
+          target="_blank"
+          rel="noreferrer"
+        >
+          WhatsApp арқылы жауап беру
+        </a>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Жылдам өту">
+      <a href="#timer">Таймер</a>
+      <a href="#album">Фото</a>
+      <a href="#map">Карта</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <script src="script.js"></script>
+  </body>
+</html>
